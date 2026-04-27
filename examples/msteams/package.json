@@ -1,0 +1,19 @@
+{
+  "name": "msteams",
+  "version": "1.0.0",
+  "private": "true",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "DEBUG=botas:info tsx --env-file .env index.ts"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.12.21",
+    "botas-express": "^0.3.33"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

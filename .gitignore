@@ -1,7 +1,7 @@
 /models
 /models/errors
 /types
-/node_modules
+node_modules/
 /examples/node_modules
 /lib
 /sdk
@@ -35,5 +35,6 @@
 /examples/package-lock.json
 /examples/nextjs-example/package-lock.json
 /examples/nextjs-example/package.lock.json
+/examples/msteams/package-lock.json
 /temp
 .codanna/**
